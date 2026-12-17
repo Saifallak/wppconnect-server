@@ -45,9 +45,8 @@ test('legacy callers retain the callable API and attached matching helpers', () 
 test('the installed facade is the reviewed source and delegates to a patched registry engine', () => {
   assert.equal(
     legacyRequire('minimatch-engine/package.json').version,
-    '11.0.3'
+    '11.0.10'
   );
-  assert.equal(modern('minimatch/package.json').version, '11.0.8');
   assert.equal(
     fs.readFileSync(owner.resolve('minimatch'), 'utf8').replace(/\r\n/g, '\n'),
     fs
@@ -59,10 +58,22 @@ test('the installed facade is the reviewed source and delegates to a patched reg
   );
 });
 
+test('modern glob consumers resolve the reviewed minimatch version', () => {
+  const parser = createRequire(require.resolve('@typescript-eslint/parser'));
+  const typescriptEstree = createRequire(
+    parser.resolve('@typescript-eslint/typescript-estree')
+  );
+  const glob = createRequire(modern.resolve('glob'));
+
+  assert.equal(modern('minimatch/package.json').version, '11.0.13');
+  assert.equal(typescriptEstree('minimatch/package.json').version, '11.0.13');
+  assert.equal(glob('minimatch/package.json').version, '11.0.13');
+});
+
 test('both registry engines bound first-phase glob amplification', () => {
   for (const [modulePath, rejectsAmplification] of [
     [modern.resolve('minimatch'), true],
-    [legacyRequire.resolve('minimatch-engine'), false],
+    [legacyRequire.resolve('minimatch-engine'), true],
   ]) {
     const code = `
       const assert = require('node:assert/strict');
@@ -231,13 +242,13 @@ test('modern owners use patched glob and retain synchronous and asynchronous API
   const dir = fixture();
   try {
     for (const [name, version] of Object.entries({
-      'archiver-utils': '14.0.6',
-      'test-exclude': '14.0.6',
-      rimraf: '14.0.6',
-      '@jest/reporters': '14.0.6',
-      'jest-config': '14.0.6',
-      'jest-runtime': '14.0.6',
-      cacache: '14.0.6',
+      'archiver-utils': '14.0.9',
+      'test-exclude': '14.0.9',
+      rimraf: '15.0.3',
+      '@jest/reporters': '14.0.9',
+      'jest-config': '14.0.9',
+      'jest-runtime': '14.0.9',
+      cacache: '14.0.9',
     })) {
       const caller = createRequire(require.resolve(name));
       const glob = caller('glob');

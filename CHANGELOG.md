@@ -1,3 +1,90 @@
+## [2.10.111](https://github.com/wppconnect-team/wppconnect-server/compare/v2.10.110...v2.10.111) (2026-12-17)
+
+## [2.10.110](https://github.com/wppconnect-team/wppconnect-server/compare/v2.10.109...v2.10.110) (2026-12-13)
+
+## [2.10.109](https://github.com/wppconnect-team/wppconnect-server/compare/v2.10.108...v2.10.109) (2026-12-13)
+
+
+### Bug Fixes
+
+* **deps:** update modern minimatch consumers to 11.0.12 ([3c9a160](https://github.com/wppconnect-team/wppconnect-server/commit/3c9a160b30f6806c94cd55576723f79da18f204f))
+* **deps:** update server glob resolutions to 14.0.9 ([e7dd382](https://github.com/wppconnect-team/wppconnect-server/commit/e7dd382c1aea977ae684819a955d2dba7a4ebb4a))
+* **middleware:** skip phone lookup for LID recipients ([ab7bcb3](https://github.com/wppconnect-team/wppconnect-server/commit/ab7bcb3cc9adc2c1411095007c4c7d4b9a1c7375))
+
+## [2.10.108](https://github.com/wppconnect-team/wppconnect-server/compare/v2.10.107...v2.10.108) (2026-12-08)
+
+## [2.10.107](https://github.com/wppconnect-team/wppconnect-server/compare/v2.10.106...v2.10.107) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** align the remaining minimatch engines ([329aeba](https://github.com/wppconnect-team/wppconnect-server/commit/329aeba2a01d01621f41bc94acf81a3c9672ed5d))
+
+## [2.10.106](https://github.com/wppconnect-team/wppconnect-server/compare/v2.10.105...v2.10.106) (2026-12-04)
+
+## [2.10.105](https://github.com/wppconnect-team/wppconnect-server/compare/v2.10.104...v2.10.105) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** update WPPConnect to 2.4.8 ([b515f89](https://github.com/wppconnect-team/wppconnect-server/commit/b515f89c4a029870c48e0976e9eb8208824029dc))
+
+## [2.10.104](https://github.com/wppconnect-team/wppconnect-server/compare/v2.10.103...v2.10.104) (2026-12-01)
+
+## [2.10.103](https://github.com/wppconnect-team/wppconnect-server/compare/v2.10.102...v2.10.103) (2026-11-30)
+
+## [2.10.102](https://github.com/wppconnect-team/wppconnect-server/compare/v2.10.101...v2.10.102) (2026-11-30)
+
+## [2.10.101](https://github.com/wppconnect-team/wppconnect-server/compare/v2.10.100...v2.10.101) (2026-11-29)
+
+## [2.10.100](https://github.com/wppconnect-team/wppconnect-server/compare/v2.10.99...v2.10.100) (2026-11-29)
+
+
+### Bug Fixes
+
+* respond when res.send gets a non-string body ([#2761](https://github.com/wppconnect-team/wppconnect-server/issues/2761)) ([7f2e256](https://github.com/wppconnect-team/wppconnect-server/commit/7f2e256dd68eb685036c889967fcaf450a5294cc))
+
+## [2.10.99](https://github.com/wppconnect-team/wppconnect-server/compare/v2.10.98...v2.10.99) (2026-11-26)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @wppconnect-team/wppconnect to ^2.4.7 ([#2760](https://github.com/wppconnect-team/wppconnect-server/issues/2760)) ([36e82cf](https://github.com/wppconnect-team/wppconnect-server/commit/36e82cf496bacf9d3cbfe798e9ab681b8a53ae0f))
+
+## [2.10.98](https://github.com/wppconnect-team/wppconnect-server/compare/v2.10.97...v2.10.98) (2026-11-26)
+
+## [2.10.97](https://github.com/wppconnect-team/wppconnect-server/compare/v2.10.96...v2.10.97) (2026-11-24)
+
+## [2.10.96](https://github.com/wppconnect-team/wppconnect-server/compare/v2.10.95...v2.10.96) (2026-11-24)
+
+## [2.10.95](https://github.com/wppconnect-team/wppconnect-server/compare/v2.10.94...v2.10.95) (2026-11-24)
+
+## [2.10.94](https://github.com/wppconnect-team/wppconnect-server/compare/v2.10.93...v2.10.94) (2026-11-24)
+
+## [2.10.93](https://github.com/wppconnect-team/wppconnect-server/compare/v2.10.92...v2.10.93) (2026-11-24)
+
+## [2.10.92](https://github.com/wppconnect-team/wppconnect-server/compare/v2.10.91...v2.10.92) (2026-11-24)
+
+## [2.10.91](https://github.com/wppconnect-team/wppconnect-server/compare/v2.10.90...v2.10.91) (2026-11-24)
+
+## [2.10.90](https://github.com/wppconnect-team/wppconnect-server/compare/v2.10.89...v2.10.90) (2026-11-24)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @wppconnect-team/wppconnect to ^2.4.6 ([#2752](https://github.com/wppconnect-team/wppconnect-server/issues/2752)) ([bb5521f](https://github.com/wppconnect-team/wppconnect-server/commit/bb5521fd0330de9c1f40fbdd08d6798a2ea4961a))
+
+## [2.10.89](https://github.com/wppconnect-team/wppconnect-server/compare/v2.10.88...v2.10.89) (2026-11-22)
+
+## [2.10.88](https://github.com/wppconnect-team/wppconnect-server/compare/v2.10.87...v2.10.88) (2026-11-22)
+
+## [2.10.87](https://github.com/wppconnect-team/wppconnect-server/compare/v2.10.86...v2.10.87) (2026-11-19)
+
+
+### Bug Fixes
+
+* download event media by message ID without a URL ([#2739](https://github.com/wppconnect-team/wppconnect-server/issues/2739)) ([466647e](https://github.com/wppconnect-team/wppconnect-server/commit/466647ebdb2bdb474f9ec226b153d0a2de780ea5))
+
 ## [2.10.86](https://github.com/wppconnect-team/wppconnect-server/compare/v2.10.85...v2.10.86) (2026-11-17)
 
 ## [2.10.85](https://github.com/wppconnect-team/wppconnect-server/compare/v2.10.84...v2.10.85) (2026-11-17)
